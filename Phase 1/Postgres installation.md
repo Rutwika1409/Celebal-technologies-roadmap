@@ -61,7 +61,7 @@ I followed these steps to install PostgreSQL on Windows:
 7.  Completed the installation.
     
 
-** Things I learned during installation:**
+**Things I learned during installation:**
 
 *   The PostgreSQL server runs in the background and manages the database.
 *   The postgres user is the default administrative user created during installation.
