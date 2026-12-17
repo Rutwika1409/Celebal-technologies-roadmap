@@ -1,0 +1,29 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Generated data & logs
+Data ingestion/data/
+Data ingestion/logs/
+REST API/output/
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

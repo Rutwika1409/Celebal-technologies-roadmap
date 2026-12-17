@@ -1,0 +1,25 @@
+# Large raw CSV datasets (keep queries, schemas, and exported Results/)
+**/Database/*.csv
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Office temp lock files
+~$*.docx
+~$*.xlsx
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

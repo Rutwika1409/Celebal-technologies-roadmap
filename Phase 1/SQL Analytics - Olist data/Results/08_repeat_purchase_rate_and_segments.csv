@@ -1,0 +1,4 @@
+customer_segment,customers,customer_pct,total_revenue,revenue_pct
+1 Order (One-Time),92096,96.96,14845311.82,94.34
+2 Orders (Repeat),2651,2.79,771896.77,4.91
+3+ Orders (Loyal),236,0.25,118318.44,0.75

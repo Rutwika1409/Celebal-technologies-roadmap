@@ -1,0 +1,4 @@
+"discount_category","total_records","average_discount","total_revenue","total_profit","profit_margin_percentage"
+"Low Discount",7209,0.10000000000000000000,1111050.00,556010.30,50.04
+"Medium Discount",24654,0.25030421027013871988,3594328.00,1652599.60,45.98
+"High Discount",19427,0.44737980026768248739,3108033.00,1402576.70,45.13

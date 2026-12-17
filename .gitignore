@@ -1,0 +1,39 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Large raw datasets & generated pipeline data
+Phase 1/**/Database/*.csv
+Phase 2/Data ingestion/data/
+Phase 2/REST API/output/
+Phase 5/Pyspark ETL/data/raw/
+Phase 5/Pyspark ETL/data/staged/
+
+# Logs & archives
+logs/
+*.log
+*.zip
+
+# Office temp lock files
+~$*.docx
+~$*.xlsx
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

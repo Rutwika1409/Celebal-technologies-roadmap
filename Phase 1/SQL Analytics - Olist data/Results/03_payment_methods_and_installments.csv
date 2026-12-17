@@ -1,0 +1,7 @@
+payment_type,installment_tier,total_orders,total_payment,avg_payment
+credit_card,2-6x,38598,5937495.58,153.40
+credit_card,7+ Installments,12018,4003930.16,332.22
+boleto,Non-Credit,19539,2826802.30,144.67
+credit_card,1x Full,25100,2408616.82,95.78
+voucher,Non-Credit,3745,349874.40,62.33
+debit_card,Non-Credit,1515,212417.75,140.12
